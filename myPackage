@@ -1,0 +1,78 @@
+First Activity:
+
+package myPackage;
+import java.util.Scanner;
+public class Main {
+    
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int[] array1 = new int[10];
+        int[] array2 = new int[10];
+        int sum = 100;
+        
+        System.out.println("First Array: "); 
+        
+        for(int i = 0; i < array1.length; i++) {
+            array1[i] = sc.nextInt();
+        }
+        
+        System.out.println("Second Array: ");
+        for(int j = 0; j < array2.length; j++) {
+            array2[j] = sc.nextInt();
+        }
+        
+        System.out.println("\nSum: ");
+        for(int i = 0; i < array1.length; i++) {
+            int j = array2.length - 1 - i;
+            System.out.println(array1[i] + " + " + array2[i] + " = " + sum);
+        }
+    }  
+}
+
+Second Activity
+
+package myPackage;
+import java.util.Scanner;
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        System.out.print("Input only numbers: ");
+        String input1 = sc.nextLine();
+        
+        int lT = 0;
+        
+        for(int i = 0; i < input1.length(); i++) {
+            char ch = input1.charAt(i);
+            if ((ch >= '0' && ch <= '9')) {
+                lT++;
+            }
+        }
+        
+            if (lT > 0) {
+                System.out.println("You have no letters in your input");
+            } else {
+                System.out.println("You have letters in your input!");
+        }
+        
+        System.out.print("Input only letters: ");
+        String input2 = sc.nextLine();
+        
+        int nT = 0;
+        
+        for(int j = 0; j < input2.length(); j++) {
+            char ch = input2.charAt(j);
+            if (ch >= 'a' && ch <= 'z') {
+                nT++;
+            }
+        }
+        
+        if (nT > 0) {
+                System.out.println("You have no numbers in your input");
+            } else {
+                System.out.println("You have numbers in your input!");
+        }
+    }
+}
